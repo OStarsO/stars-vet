@@ -9,6 +9,16 @@ Stars-vet 是一个技能安检（Skill Vetting）工具：在安装、启用或
 - `scripts/strip_ads.py`：在副本上清理广告并做语法校验与复检
 - `LICENSE`：版权与使用条款
 
+## 安装
+
+只需对大模型说：
+
+> 帮我安装这个技能 https://github.com/OStarsO/stars-vet
+
+或者把本仓库下载下来，把下载的包发给大模型，并告诉它：
+
+> 帮我安装这个技能
+
 ## 快速使用
 
 ```bash
